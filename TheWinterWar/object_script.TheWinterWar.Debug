@@ -1,0 +1,17 @@
+debug/bomb.o
+debug/bullet.o
+debug/enemy.o
+debug/gameover.o
+debug/heroplayer.o
+debug/main.o
+debug/mainscene.o
+debug/map.o
+debug/mypushbutton.o
+debug/startgame.o
+debug/qrc_ree.o
+debug/qrc_resour.o
+debug/qrc_rss.o
+debug/moc_gameover.o
+debug/moc_mainscene.o
+debug/moc_mypushbutton.o
+debug/moc_startgame.o
