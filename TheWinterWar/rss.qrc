@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>rss/endbutton.png</file>
+        <file>rss/gameover.png</file>
+    </qresource>
+</RCC>

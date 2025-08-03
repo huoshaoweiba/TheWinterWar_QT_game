@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/"/>
+    <qresource prefix="/new/prefix1">
+        <file>ree/clicked.wav</file>
+        <file>ree/mainmanu.png</file>
+        <file>ree/norma.png</file>
+        <file>ree/pressed.png</file>
+    </qresource>
+</RCC>

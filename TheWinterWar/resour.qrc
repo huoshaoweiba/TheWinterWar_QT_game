@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/attack.wav</file>
+        <file>res/bgmusic.wav</file>
+        <file>res/bullet.png</file>
+        <file>res/girl.png</file>
+        <file>res/sky.png</file>
+        <file>res/sky1.png</file>
+        <file>res/theIcon.png</file>
+        <file>res/villia.png</file>
+        <file>res/zhong1.png</file>
+        <file>res/zhong2.png</file>
+        <file>res/zhong3.png</file>
+        <file>res/zhong4.png</file>
+        <file>res/zhong5.png</file>
+        <file>res/zhong6.png</file>
+        <file>res/zhong7.png</file>
+    </qresource>
+</RCC>

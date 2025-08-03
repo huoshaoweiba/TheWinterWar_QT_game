@@ -1,0 +1,17 @@
+release/bomb.o
+release/bullet.o
+release/enemy.o
+release/gameover.o
+release/heroplayer.o
+release/main.o
+release/mainscene.o
+release/map.o
+release/mypushbutton.o
+release/startgame.o
+release/qrc_ree.o
+release/qrc_resour.o
+release/qrc_rss.o
+release/moc_gameover.o
+release/moc_mainscene.o
+release/moc_mypushbutton.o
+release/moc_startgame.o
