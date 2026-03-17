@@ -6,6 +6,10 @@
 
 一款经典竖版射击游戏，玩家扮演一名勇敢的魔女，在动态滚动的地图中与源源不断的怪物展开激战！
 
+![img](Screenshots/2游戏界面.png)
+
+
+
 ## 🛠 技术栈
 
 - **框架**: Qt5
@@ -44,7 +48,7 @@ TheWinterWar/
 qmake TheWinterWar.pro
 make
 
-# 或在 Qt Creator 中直接打开 .pro 文件运行
+# 或在 Qt Creator 中直接打开 main.cpp 文件运行
 ```
 ## 📝 配置参数
 
